@@ -231,8 +231,8 @@ MediConnect/
 ## 📞 Support
 
 For any questions or issues:
-- GitHub Issues: [Create an issue](https://github.com/YOUR_USERNAME/mediconnect/issues)
-- Email: your.email@example.com
+- GitHub Issues: [Create an issue](https://github.com/EmonThePrince/mediconnect/issues)
+- Email: saimahmedemon7@gmail.com
 - Documentation: See README.md and SETUP.md
 
 ---

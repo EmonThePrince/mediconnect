@@ -136,7 +136,7 @@ We especially welcome contributions in these areas:
 
 If you have questions about contributing, feel free to:
 - Open an issue with the "question" label
-- Email us at your.email@example.com
+- Email us at saimahmedemon7@gmail.com
 - Join our discussions on GitHub
 
 ## Recognition

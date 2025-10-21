@@ -5,18 +5,18 @@
   "type": "module",
   "license": "MIT",
   "author": {
-    "name": "Your Name",
-    "email": "your.email@example.com",
-    "url": "https://github.com/yourusername"
+    "name": "Saim Ahmed Emon",
+    "email": "saimahmedemon7@gmail.com",
+    "url": "https://github.com/EmonThePrince"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/mediconnect.git"
+    "url": "https://github.com/EmonThePrince/mediconnect.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/mediconnect/issues"
+    "url": "https://github.com/EmonThePrince/mediconnect/issues"
   },
-  "homepage": "https://github.com/yourusername/mediconnect#readme",
+  "homepage": "https://github.com/EmonThePrince/mediconnect#readme",
   "keywords": [
     "healthcare",
     "hospital",
